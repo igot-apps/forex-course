@@ -1,0 +1,23 @@
+Kabu finds a setup that ticks every box. Stretched. Support. A clean hammer. He places his stop exactly where the rules say, then marks his target at the SMA fifty.
+
+And something looks wrong.
+
+The distance to his target is smaller than the distance to his stop. If he takes this trade, he's risking more than he can make.
+
+Remember the maths. Win rate and risk to reward work together. If every trade risks more than it can gain, the strategy needs to win very often just to break even. Do that over and over, and the edge disappears.
+
+So we add a filter. Before entering, Kabu measures two distances. Entry to stop. Entry to target. Then he compares them.
+
+The rule is simple. The distance to the target must be at least one and a half times the distance to the stop. A reward to risk of at least one point five to one. If it's less than that, he skips the trade. Even if every other condition is perfect.
+
+Let's check Kabu's trade from the stop loss lesson. Entry at one point zero eight five zero, stop at one point zero eight zero two. That's forty-eight pips of risk. The SMA fifty is at one point zero nine three zero, eighty pips away. Eighty divided by forty-eight is about one point seven. That passes.
+
+How does this happen? Usually because price isn't actually as stretched as it first looked. The SMA fifty is close, so there's not much room for the snap back. Or the setup has a very large pattern candle, which pushes the stop further away.
+
+In both cases, the filter is protecting him. A setup with a poor reward compared to its risk is a setup the strategy wasn't designed for.
+
+Think of it like a shop selling something you want. You still check the price. A great product at a terrible price is still a bad deal.
+
+So Kabu adds one more check to his routine, right before entry. Is the reward worth the risk?
+
+If the answer is no, he lets it go. There will be another setup.

@@ -1,0 +1,19 @@
+Sam has a new post. A chart showing one hundred dollars turning into one million in a year. "Just compound one percent a day!"
+
+The maths on that chart is real. The idea behind it isn't.
+
+Let's start with what compounding actually means. Compounding is when your gains are added to your account, so future gains are calculated on a bigger balance. If you make ten percent on one hundred dollars, you have one hundred and ten. Make ten percent again, and you have one hundred and twenty-one. Again, and you have one hundred and thirty-three dollars and ten cents. Each gain is a little bigger than the last, because it's built on top of the one before.
+
+Over long periods, that effect becomes powerful. That's true.
+
+But Sam's chart assumes something impossible. A profit every single day, with no losing days, no drawdowns, no bad weeks. Real trading doesn't work like that. Real results come in an uneven line, with losing streaks and flat periods mixed in with the gains.
+
+And here's what compounding does to losses. It works in reverse too. Lose fifty percent, and you need one hundred percent just to get back to where you started. That's why protecting your account matters more than growing it quickly. Compounding only works for you if you stay in the game.
+
+Then there's the pressure. A trader trying to make a certain percentage every day starts forcing trades on days when the strategy has no setups. That's when the rules get broken.
+
+Think of compounding like planting a tree. Over the years, it grows into something huge. But you can't make it grow faster by pulling on the leaves.
+
+So here's how Kabu thinks about compounding now. Risk a small, fixed percentage of the account on each trade. As the account grows, the same percentage becomes a slightly larger amount. As it shrinks, the amount shrinks too, which protects him during drawdowns. Let the edge play out over many trades, over a long time.
+
+Slow, steady, and still standing. That's the version of compounding that actually works.

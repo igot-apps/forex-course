@@ -1,0 +1,29 @@
+Sam has a new post. "My strategy wins ninety percent of the time!"
+
+Kabu is impressed. Ninety percent. That must be incredible.
+
+Let's look at the maths.
+
+Sam takes ten trades. He wins nine of them, and each win makes ten dollars. That's ninety dollars. But on the one losing trade, he doesn't use a stop loss. He holds on, hoping it comes back. It doesn't, and he loses one hundred and fifty dollars.
+
+Nine wins. One loss. Overall, he's down sixty dollars.
+
+A ninety percent win rate. And he's losing money.
+
+Now let's look at another trader. She wins only four trades out of ten. But on every trade, her target is twice the size of her risk. When she loses, she loses fifty dollars. When she wins, she makes one hundred.
+
+Six losses cost her three hundred dollars. Four wins make her four hundred. She's up one hundred dollars, while winning less than half her trades.
+
+What made the difference?
+
+Two numbers that always work together. Win rate, which is how often you win. And risk to reward, which is how big your wins are compared to your losses.
+
+A risk to reward of one to two means you're risking one unit to potentially make two. With that, you can be wrong more often than you're right and still be profitable.
+
+Think of a football team. You don't win the league by having the ball the most. You win by scoring more goals than you let in.
+
+So the question is never just, "How often does this strategy win?" It's, "When it wins, how much? And when it loses, how much?"
+
+And look at where that second number comes from. The size of your loss depends on where your stop loss is. The size of your win depends on where your target is. Which means where you place your stop loss doesn't just protect you. It shapes the maths of your entire strategy.
+
+Keep that in mind. It will matter a great deal very soon.

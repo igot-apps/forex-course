@@ -1,0 +1,31 @@
+Now we've reached one of the most important ideas for a beginner to understand: position size.
+
+You might hear traders talking about lots and wonder, ‘What exactly is a lot?’
+
+A lot is simply a standard way of describing the size of a Forex trade.
+
+Instead of always saying, ‘I'm trading this many units of currency,’ traders can use the term lot to describe the position size.
+
+A standard lot is commonly 100,000 units of the base currency. A mini lot is 10,000 units, and a micro lot is 1,000 units.
+
+But don't let those numbers make this seem more complicated than it is.
+
+The important idea is that the larger your position size, the larger the effect a price movement can have on your account.
+
+So two traders could enter the same currency pair, at the same price, and see the same market movement, but experience very different gains or losses because they used different position sizes.
+
+And this is why position size matters so much.
+
+Trading isn't only about deciding whether you think the market will go up or down. You also have to think about how much you're putting at risk if you're wrong.
+
+That's a lesson we'll return to in much greater detail later in this course.
+
+For now, I want you to remember the foundation we've built in this first section.
+
+Forex is the global market where currencies are traded against each other. Currency pairs show that relationship. You can go long or short, prices have a bid and an ask, the difference between them is the spread, price movements can be measured in pips, points, and pipettes, and the size of your trade is described using position size and lots.
+
+You now have the basic vocabulary you need to start understanding what traders are actually talking about.
+
+But knowing the vocabulary is only the beginning.
+
+In the next lesson, we're going to look at what actually happens behind those prices — who is participating in the Forex market, why they are trading, and how all of that activity comes together to create the market you see on your screen.

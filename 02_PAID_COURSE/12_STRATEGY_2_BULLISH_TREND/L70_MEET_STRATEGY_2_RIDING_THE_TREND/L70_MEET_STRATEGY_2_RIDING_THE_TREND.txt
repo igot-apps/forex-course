@@ -1,0 +1,23 @@
+Strategy number one was about catching price when it stretched too far and snapped back. Strategy number two is about something different. Joining a market that is already moving, and riding it.
+
+We'll focus on bullish markets, strong uptrends.
+
+Here's the idea. In a healthy uptrend, price doesn't climb in a straight line. It rises, pulls back, and then rises again. Higher highs, higher lows. The staircase.
+
+Most beginners make one of two mistakes in uptrends. Either they try to sell the top, because "it's gone up too much," and keep getting run over. Or they chase the price after a big green candle, buying at the most expensive point, right before a pullback.
+
+Strategy number two avoids both. It waits for the market to come back to it.
+
+The pieces will feel familiar.
+
+First, the market. We only use this strategy when the uptrend is clear. Price above the SMA fifty, and the SMA fifty above the SMA two hundred. That's the stricter trend rule that our candlestick indicator also offers.
+
+Second, the location. We wait for a pullback, price dipping back towards the SMA fifty, or towards a level where old resistance has become new support.
+
+Third, the candle. At that pullback, we look for a bullish rejection or reversal pattern. The same patterns you already know, a hammer, a dragonfly doji, a bullish engulfing. But this time, they're working as continuation signals. They're telling us the pullback is ending and the trend is ready to resume.
+
+Remember the river and the swirl? The pullback is the swirl. We're waiting for the water to rejoin the main flow, and then we go with it.
+
+Same three questions. Same patterns. Completely different weather.
+
+Over the next lessons, we'll build each condition, on real charts, just like we did with Strategy number one.

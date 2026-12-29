@@ -1,0 +1,27 @@
+Kabu has a new rule. "Green candle, I buy. Red candle, I sell."
+
+Simple, right? Let's test it.
+
+Here's a green candle. Kabu buys. The next candle is red, and so is the one after that. He's stopped out.
+
+So what went wrong? The candle was green. Buyers won, didn't they?
+
+Let's look closer. That green candle had a tiny body and a very long upper wick. During that hour, buyers pushed price up a long way. But by the close, sellers had pushed almost all of it back down. The candle only just finished green.
+
+Yes, buyers technically won that candle. But it was the kind of win where your team scores in the final second after being battered the whole game. It doesn't tell you they're the stronger team.
+
+So colour alone tells you very little. What matters is the strength of the candle. And for that, we look at two things: the size of the body, and the length of the wicks.
+
+A large body means one side was in control for most of the period. Price moved a long way and stayed there. That's conviction.
+
+A small body means price finished close to where it started. Neither side made much progress. That's indecision.
+
+A long wick means rejection. Price travelled somewhere, and it was pushed back. A long upper wick means higher prices were rejected. A long lower wick means lower prices were rejected.
+
+And when we say large or small, we always mean compared to the candles around it. A body that's big on a quiet day might be small on a busy one. That's also how our candlestick indicator decides. It compares each body to the average of the recent candles.
+
+So instead of asking, "Is it green or red?", Kabu learns to ask better questions. How big is the body? Where are the wicks? Who was in control at the end, and how strongly?
+
+And once Kabu starts asking those questions, he notices something. Certain candle shapes appear again and again, in the same kinds of places, telling the same kinds of stories.
+
+Traders have given those shapes names. They're called candlestick patterns.

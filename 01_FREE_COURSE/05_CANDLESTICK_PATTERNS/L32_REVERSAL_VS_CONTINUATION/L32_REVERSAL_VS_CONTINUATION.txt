@@ -1,0 +1,21 @@
+Kabu sees a hammer in the middle of a strong uptrend, after a small dip. He's confused. "I thought a hammer means price is going to reverse. But price was already going up."
+
+Good question. Let's clear this up.
+
+Every pattern we've learned describes something happening between buyers and sellers. But what that means for the bigger picture depends on what price was already doing.
+
+A reversal is when the existing direction may change. After a long decline, a hammer or a bullish engulfing suggests the selling may be coming to an end and price might turn upwards.
+
+A continuation is when the existing direction may carry on. If the overall trend is up, and price dips for a few candles, a hammer at the bottom of that dip suggests the dip is ending, and the original uptrend may continue.
+
+Look at what happened there. Same hammer, same story inside the candle. Lower prices were rejected. But in the first case, it may mark the end of a decline. In the second case, it marks the end of a small pullback within an uptrend.
+
+Think of a river flowing downstream. Now and then, water swirls backwards near the bank for a moment, then rejoins the main flow. That swirl is the pullback. The river is the trend.
+
+So the pattern describes what happened in that moment. The bigger picture tells you whether it's likely to be a reversal or a continuation.
+
+There are patterns designed specifically to show continuation, with names like rising three methods. You'll find them in your bonus cheat sheet. But you don't need them. Our ten core patterns, read in the right context, can do both jobs.
+
+And this is going to matter a lot later. Our first strategy uses patterns as reversals, catching price as it turns back. Our second strategy uses them as continuations, catching price as it rejoins the trend.
+
+Now it's time to get these patterns onto your chart automatically.

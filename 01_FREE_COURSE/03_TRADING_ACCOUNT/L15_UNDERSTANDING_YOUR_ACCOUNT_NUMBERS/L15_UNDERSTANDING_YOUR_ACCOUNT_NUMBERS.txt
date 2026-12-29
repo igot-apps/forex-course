@@ -1,0 +1,29 @@
+Kabu now has a demo account. He opens MT5, and at the bottom of the screen he sees a row of numbers. Balance. Equity. Margin. Free margin. Margin level.
+
+When he lost his two hundred dollars, these numbers were on his screen the whole time. He just didn't know what they meant.
+
+So let's fix that, one number at a time.
+
+Balance is the money in your account when you have no open trades. If you deposit one thousand dollars, your balance is one thousand dollars. Your balance only changes when a trade is closed.
+
+Equity is your balance plus or minus whatever your open trades are currently doing. If you have a trade that's up fifty dollars, your equity is one thousand and fifty. If it's down fifty, your equity is nine hundred and fifty. Equity is the real-time value of your account.
+
+Here's where Kabu went wrong. He was watching his balance and thinking, "I still have my two hundred dollars." But his equity was falling the entire time.
+
+Next, margin. When you open a trade, your broker sets aside part of your money as a deposit to keep that trade open. That deposit is the margin. It isn't a fee, and it isn't spent. It's locked while the trade is open and released when you close it.
+
+Free margin is what's left over. It's the money still available to open new trades, or to absorb losses on the trades you already have.
+
+And margin level is a percentage that compares your equity to your used margin. The lower it gets, the closer you are to trouble.
+
+Think of it like renting an apartment. Your balance is the money in your bank. The margin is the security deposit you hand over to the landlord. Your free margin is what you have left to live on. If your spending keeps eating into what's left, eventually the landlord starts to worry.
+
+And in trading, when the broker starts to worry, they don't send a polite letter. They start closing your trades.
+
+That's exactly what happened to Kabu. That message, "stop out", wasn't bad luck. It was the result of these numbers.
+
+But how did a two hundred dollar account burn so fast?
+
+To answer that, we need to talk about the word Sam never explains in his posts.
+
+Leverage.

@@ -1,0 +1,25 @@
+When Kabu opened his first account, there was a setting he didn't even notice. Leverage: one to five hundred.
+
+Sam's advice on leverage is simple. "Max it out. More leverage, more money."
+
+It sounds logical. So let's test it.
+
+Leverage lets you control a larger position than the money you've put down. With one to one hundred leverage, every one dollar of your margin can control one hundred dollars in the market. So with one thousand dollars, you could control a position worth up to one hundred thousand dollars.
+
+Here's the part Sam leaves out. Leverage doesn't change how much the market moves. It changes how big your position can be. And the bigger your position, the more each move costs or pays you.
+
+So leverage doesn't make you money. Leverage makes your position bigger. And bigger works in both directions.
+
+Let's look at what happened to Kabu. With two hundred dollars and high leverage, the app let him open a position far too large for his account. When price moved against him by only a small amount, the loss on that large position was enormous compared to his two hundred dollars. His equity collapsed, his margin ran out, and the broker closed him out.
+
+The market didn't do anything dramatic. Kabu's position size did.
+
+Think of leverage like the engine in a car. A powerful engine means the car can go very fast. It doesn't mean you should drive at full speed through a busy town. Professional drivers have powerful cars too. The difference is how they use the accelerator.
+
+So here's the correct way to think about it. Leverage is a tool that decides how much margin you need to open a trade. Your risk is decided by something else entirely: your position size and where your stop loss is. We'll build that exact calculation later in this course.
+
+For now, remember this. High leverage doesn't force you to take a big trade. It allows you to. And allowing a beginner to take a huge trade is exactly how two hundred dollars disappears before lunch.
+
+But Kabu still has a question. If leverage let him open that trade, why did the broker close it? Who decided he'd lost enough?
+
+That's margin. And that's next.

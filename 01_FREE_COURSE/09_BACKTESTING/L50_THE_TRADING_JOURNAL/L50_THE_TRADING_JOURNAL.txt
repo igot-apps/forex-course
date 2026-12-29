@@ -1,0 +1,19 @@
+Kabu has backtested twenty trades. He's excited. But when he tries to remember how they went, it's a blur. He remembers the big winner clearly. He remembers the painful loss. Everything in between is fuzzy.
+
+Our memories are terrible at trading statistics. We remember the dramatic trades and forget the ordinary ones. And the ordinary ones are usually most of the results.
+
+That's why every serious trader keeps a journal.
+
+A trading journal is a simple record of every trade, backtest or real. For each trade, write down the date, the pair and the timeframe. The direction, long or short. Your entry price, your stop loss and your target. The result, in pips and in money, or as a multiple of your risk. A screenshot of the chart at entry. And a short note: did I follow every rule? How did I feel?
+
+That last part matters more than it looks. When you review your journal, you're not only learning about the strategy. You're learning about yourself. Maybe you notice that most of your losses come from trades you took on Friday afternoons. Or that every time you broke a rule, you lost.
+
+Think of a journal like the black box on an aeroplane. When something goes wrong, investigators don't guess what happened. They read the recording. A journal lets you do the same thing with your trading.
+
+There's a journal template in your bonus material. Use it from your very first backtest.
+
+And after enough trades, the journal gives you something no screenshot from Sam ever will. Real evidence. Your win rate. Your average win and loss. Your worst losing streak. Your honest results.
+
+Kabu has come a long way. He knows his account, his risk and his costs. He can read candles and patterns. He can read the trend, the levels and the mean. He has a checklist, a reason to follow rules, and a way to test them.
+
+He's ready for his first real strategy.

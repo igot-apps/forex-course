@@ -1,0 +1,25 @@
+# Large production files
+
+99_ASSETS/recordings/*
+99_ASSETS/exports/*
+99_ASSETS/audio/*
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+
+# Media stays local (not in the repo)
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mov
+
+# Built site (GitHub Actions builds it)
+_site/

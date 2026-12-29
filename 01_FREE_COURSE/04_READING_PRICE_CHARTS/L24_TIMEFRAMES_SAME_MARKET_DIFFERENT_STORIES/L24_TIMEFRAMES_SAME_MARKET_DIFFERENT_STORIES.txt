@@ -1,0 +1,23 @@
+Kabu is looking at EURUSD on the five-minute chart. Price is clearly going up. He's about to buy.
+
+Then he switches to the daily chart out of curiosity, and his heart sinks. On the daily chart, price is falling. The move he was looking at on the five-minute chart is just a tiny bounce inside a much bigger drop.
+
+Which chart is right?
+
+Both are. They're telling the same story at different zoom levels.
+
+A timeframe is simply how much time each candle represents. On a five-minute chart, each candle is five minutes. On a one-hour chart, each candle is one hour. On the daily chart, each candle is one full day.
+
+Think of it like a map. Zoom in, and you can see individual streets. Zoom out, and you can see the whole country. Neither map is wrong. But if you only ever look at the street, you might not realise you're walking towards the edge of a cliff.
+
+Now, Sam has an opinion about timeframes too. "Trade the one-minute chart. More trades, more money."
+
+Here's what that misses. Lower timeframes have more noise. Small random movements look like big signals. You take more trades, you pay more spread, and you need to make faster decisions with less time to think. For a beginner, that's usually more mistakes, not more money.
+
+Higher timeframes move more slowly. Each candle contains more information, signals are clearer, and you have time to think before you act.
+
+So in this course, we'll generally use higher timeframes, like the one-hour, four-hour and daily charts, to understand the bigger picture before we make decisions.
+
+And the habit Kabu builds from today is simple. Before he looks for a trade, he zooms out first.
+
+Now let's go back to the question we left hanging. A green candle. Does it mean buy?

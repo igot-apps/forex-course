@@ -1,0 +1,33 @@
+Kabu has all the pieces. Candlestick patterns. Trends. Ranges. Support and resistance. The mean. Stretch.
+
+But when he opens a chart, he still freezes. There's so much to look at. Where does he start?
+
+He needs an order. A routine he can follow on every chart, every time.
+
+So here it is. Three questions, always in the same order.
+
+Question one. What market is this?
+
+Is it trending up, trending down, or ranging? Where is price compared to the SMA fifty? Where is the SMA fifty compared to the SMA two hundred? Is price calm, or stretched far from the mean?
+
+This tells you which kind of trade even makes sense. You don't look for the same setup in a storm and on a sunny day.
+
+Question two. Where is price?
+
+Is it at a meaningful location? A support level, a resistance level, a pullback to the moving average? Or is it in the middle of nowhere, with no reason for anyone to care?
+
+This tells you whether this is a place where a reaction is likely.
+
+Question three. What is the candle saying?
+
+Is there a pattern that matches the trade you're looking for? Rejection of lower prices at support? A shift in control at a stretched extreme?
+
+This tells you whether buyers or sellers are actually showing up right now.
+
+And here's the rule. All three answers must agree. If any one of them says no, there is no trade.
+
+Think of it like a pilot's pre-flight checklist. The pilot doesn't skip a step because they're in a hurry, or because the weather looks nice. If one check fails, the plane doesn't take off. It doesn't matter how good the other checks looked.
+
+Notice the order, too. The candle comes last. That's the opposite of what Kabu used to do. He used to see a pattern first, and then go looking for reasons to take the trade. Now the pattern is the final confirmation, not the starting point.
+
+Let's see how much difference that makes on a real chart.

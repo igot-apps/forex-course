@@ -1,0 +1,35 @@
+Let's go back to the moment we left Kabu. His setup is ready. Price is stretched below the mean, sitting at support, and a bullish engulfing has just closed. His finger is over the button.
+
+Three possible stops. Just below the pattern. Below the support zone. Or a fixed distance based on how much the pair normally moves.
+
+Let's test each one on its own, the way Kabu would.
+
+Option one. Kabu puts his stop just below the low of the engulfing candle. Tight and neat. Price dips, pokes a few pips below that low, takes out his stop, and then rallies all the way back to the SMA fifty. He was right about the trade, and he still lost. Why? Because the low of a single candle is just one point, and markets often wick a little past obvious points before turning. With no room at all, normal noise and the spread are enough to knock him out.
+
+Option two. Below the support zone. Better. But on this chart, the hammer's wick actually pushed below the bottom of the zone before buyers rejected it. Kabu's stop sits above that wick, inside the area sellers have already reached. Price only has to repeat what it did an hour ago to stop him out.
+
+Option three. A fixed distance. It gives the trade room, but it ignores the chart completely. On this example, it puts the stop right in the middle of the support zone, where buyers are still defending. Price drifts into the zone, as support zones often do, stops Kabu out, and then turns up from exactly where his idea said it would.
+
+So each option has a good idea inside it. And each one, on its own, is incomplete.
+
+Here's the rule this strategy uses. It takes the best part of all three.
+
+Step one. Find the lowest point of the setup. Look at the low of the reversal pattern and the bottom of the support zone. Whichever is lower, that's your line. That's the last place buyers defended.
+
+Step two. Add a buffer below that line, equal to one quarter of the ATR, the average true range, over fourteen periods, on the timeframe you're trading. The ATR measures how much the pair normally moves per candle. A quarter of it is enough room for the usual wick noise and the spread, without making the stop huge.
+
+Step three. That's your stop loss. Lowest point of the setup, minus a quarter ATR.
+
+Why does this make sense? Think about what our trade is saying. We're betting that buyers will defend this support and the rubber band will snap back to the mean. If price breaks below the lowest point buyers defended, by more than normal noise, that bet is simply wrong. Not unlucky. Wrong. That's exactly where we want to be out.
+
+Think of a castle. The support zone and the pattern's wick are the walls. You don't post your guard on top of the inner wall, and you don't post him in the next village. You post him just outside the outermost wall, with enough space that ordinary waves in the moat don't count as an attack.
+
+Let's put real numbers on it. Kabu is trading EURUSD on the four-hour chart. The support zone's bottom is at one point zero eight two zero. The engulfing pattern's low is one point zero eight one two. The lower of the two is one point zero eight one two. The ATR is forty pips, so a quarter of it is ten pips. His stop goes at one point zero eight zero two.
+
+His entry is one point zero eight five zero. That's a stop distance of forty-eight pips.
+
+And now, with that number, everything else in the system can be built. His position size comes from that distance and his chosen risk. And his reward compared to that risk tells him whether the trade is even worth taking. Both of those are coming next.
+
+Kabu marks his stop at one point zero eight zero two. For the first time since he lost his two hundred dollars, he knows exactly where he's wrong, and exactly why.
+
+But before he presses buy, there are two more numbers to work out.

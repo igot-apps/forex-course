@@ -1,0 +1,19 @@
+Every Saturday morning, Kabu sits down with a cup of tea and his trading journal. No charts open. No trades. Just review.
+
+This is one of the habits that separates traders who improve from traders who repeat the same mistakes for years.
+
+A weekly review answers three questions.
+
+First, did I follow my rules? Go through every trade. For each one, ask: did it pass every condition? Was the stop where the rules say? Was the size correct? Then look at the trades you didn't take. Were there valid setups you skipped? This question matters more than whether you made or lost money, because following the rules is the only part you control.
+
+Second, what are the results telling me? How many trades? How many winners and losers? How does this compare to the backtest? Are the numbers in the normal range, or is something unusual happening?
+
+Third, what will I do differently next week? One or two specific changes. Not "trade better". Something like, "I'll stop trading after two losses in a day," or "I'll check the calendar before every session."
+
+Then there's what not to do. Don't change your strategy because of one bad week. One week is a tiny sample. Changes to the strategy itself should only come after a large number of trades, and after testing.
+
+Think of a sports team watching the recording of their last match. They're not watching to celebrate or to feel bad. They're watching to see what they did, and what they'll do differently next time.
+
+Kabu closes his journal. He followed his rules on every trade except one. That one lost. He writes down why, and what he'll do next time.
+
+Then he gets on with his weekend.

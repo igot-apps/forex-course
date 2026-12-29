@@ -1,0 +1,25 @@
+This is the moment Kabu has been working towards since the day he lost his two hundred dollars. His first real strategy.
+
+And here's the thing. He already knows every piece of it. He just hasn't put them together yet.
+
+Strategy number one is a mean reversion strategy. We'll call it the Rubber Band.
+
+Remember the idea. Price tends not to stay too far from its average for long. When it stretches a long way from the SMA fifty, the tension builds, and it often snaps back towards it.
+
+But we also know that stretched alone isn't enough. A rubber band can keep stretching. A falling market can keep falling. So we need evidence, at the right place, that the snap back has actually started.
+
+That gives us three conditions. And you'll recognise them, because they're the three questions from our checklist.
+
+Condition one, the market. Price is stretched well below the SMA fifty. Sellers have pushed hard and far.
+
+Condition two, the location. Price has reached a support level, an area where buyers have stepped in before.
+
+Condition three, the candle. A bullish rejection or reversal pattern forms at that support. A hammer, a dragonfly doji, a bullish engulfing, or a morning star. Evidence that buyers are pushing back.
+
+When all three line up, we have a setup. And our target is the mean itself. We're aiming for price to snap back towards the SMA fifty.
+
+For now, we'll focus on buy setups, where price is stretched below the mean. The same logic works in reverse for sell setups, and we'll cover that later.
+
+Think about how far Kabu has come. On day one, he clicked a green button because a stranger on the internet told him to. Today, he's waiting for three specific conditions, each one with a reason behind it.
+
+Over the next few lessons, we're going to build this strategy one condition at a time, on real charts. Starting with setting the chart up properly.

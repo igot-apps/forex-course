@@ -1,0 +1,19 @@
+The most expensive trades are often the ones you shouldn't have taken at all.
+
+So let's be clear about when Kabu leaves Strategy number one alone, even if a setup appears.
+
+The first situation is a powerful downtrend. If the SMA fifty is falling steeply, and it's well below the SMA two hundred, the market may be in a strong, sustained decline. In those conditions, the rubber band can keep stretching. Price can stay far below the mean for a long time, and the average simply moves down to meet it. Mean reversion trades in these markets often fail again and again.
+
+The second situation is major news. Around big economic announcements, like interest rate decisions or major employment reports, price can move violently in either direction, spreads can widen, and normal patterns stop meaning very much. Kabu checks the economic calendar before the session, and avoids opening new trades just before high-impact news.
+
+The third situation is a weak location. If the support level is unclear, or he has to talk himself into it, it's not good enough.
+
+The fourth is a poor risk to reward. We've just covered that one. If the mean is too close, the trade isn't worth it.
+
+And the fifth situation has nothing to do with the chart. It's Kabu himself. If he's angry about a previous loss, desperate to win something back, tired, or distracted, he doesn't trade. A good strategy in the hands of an emotional trader is no longer a good strategy.
+
+Think of a lifeguard deciding whether to let people swim. The beach is beautiful and the water looks inviting. But if there's a red flag for a strong current, nobody goes in. It's not about whether the day looks nice. It's about whether the conditions are safe.
+
+Every one of these rules does the same job. It removes trades where the odds are against the strategy.
+
+Kabu has written them on the top of his checklist. Before he even asks the three questions, he asks one more. "Is this a market where this strategy should be used at all?"

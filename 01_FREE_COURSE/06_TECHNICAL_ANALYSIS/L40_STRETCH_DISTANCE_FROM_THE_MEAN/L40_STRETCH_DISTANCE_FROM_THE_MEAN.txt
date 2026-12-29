@@ -1,0 +1,25 @@
+Kabu notices something about his dog on a lead. Sometimes the dog runs so far ahead that the lead is pulled completely tight. And when that happens, what comes next? The dog gets pulled back towards the owner.
+
+Price behaves in a similar way.
+
+Most of the time, price stays reasonably close to its moving average. But sometimes, after a sharp sell-off or a sudden rally, price moves a long way from it. The gap between price and the SMA fifty becomes unusually large.
+
+We call that price being stretched.
+
+Think of a rubber band. Stretch it a little, and nothing much happens. Stretch it a long way, and the tension builds. Eventually, something gives, and the band snaps back.
+
+When price is stretched far below the mean, sellers have often pushed hard and fast. Many of them have already sold. Fewer people are left to keep selling, and buyers start to see value. That's when price often snaps back towards the average.
+
+The same is true in the other direction. When price is stretched far above the mean, it often pulls back towards it.
+
+Traders call this mean reversion. The tendency of price to revert, or return, towards its mean.
+
+Now, here's the warning. Stretched does not mean price must turn right now. A rubber band can stretch further than you expect. In a powerful trend, price can stay stretched for a long time, and the average simply moves to catch up. If you buy just because price is a long way from the mean, you may be buying into a falling knife.
+
+So being stretched is the setup, not the trigger. It tells you where to start looking. What you need is evidence that the snap back is actually beginning.
+
+Kabu thinks about that for a moment. Evidence that sellers are being rejected. Evidence that control is shifting.
+
+He already knows what that looks like. A hammer. A dragonfly doji. A bullish engulfing.
+
+The pieces are starting to fit together. But before they do, there's one more trap to avoid.

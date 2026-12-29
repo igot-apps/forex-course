@@ -1,0 +1,31 @@
+So far, every Rubber Band trade Kabu has taken has been a buy. Price stretched below the mean, and he bought the snap back up.
+
+But a rubber band stretches in both directions.
+
+Sometimes price rallies too far, too fast, well above the SMA fifty. Buyers have pushed hard. Many of them have already bought. And just like before, the tension builds, and price often snaps back down towards the mean.
+
+That's the sell setup. And the good news is that Kabu doesn't need to learn a new strategy. He just needs to flip the one he has.
+
+Condition one, the market. Price is stretched well above the SMA fifty. The gap is unusually large compared to the rest of the chart, and it got that way quickly.
+
+Condition two, the location. Price has reached a resistance zone, an area where sellers have stepped in before.
+
+Condition three, the candle. A bearish rejection or reversal pattern closes at that resistance. A shooting star. A gravestone doji. A bearish engulfing. Or an evening star, which, like the morning star, you'll usually need to spot by eye.
+
+In the indicator settings, Kabu switches the pattern type to bearish, so the red labels appear above the candles.
+
+The entry is the open of the next candle, after the pattern closes.
+
+The stop is the mirror of the buy rule. Find the highest point of the setup, the high of the pattern or the top of the resistance zone, whichever is higher. Then add a quarter of the ATR above it. If price breaks above the highest point sellers defended, by more than normal noise, the idea is wrong.
+
+The target is the SMA fifty at the moment of entry, fixed, below price this time.
+
+The reward to risk filter is the same. The distance down to the target must be at least one and a half times the distance up to the stop, or the trade is skipped.
+
+And the management rules are the same. At plus one R, the stop moves down to the entry price. No partial profits. And if ten candles close without reaching the target or the stop, the trade is closed at market.
+
+The red flags flip too. Just as Kabu avoids buying stretched dips in a powerful downtrend, he avoids selling stretched rallies in a powerful uptrend. If the SMA fifty is rising steeply and is well above the SMA two hundred, the rubber band can keep stretching upwards, and he leaves it alone. That's trend weather, and in that weather, he has a different tool, which you'll meet in Strategy number two.
+
+Think of a mirror. Everything is reversed, left becomes right, up becomes down, but the face is exactly the same.
+
+Same logic. Same checklist. Same discipline. Just facing the other way.

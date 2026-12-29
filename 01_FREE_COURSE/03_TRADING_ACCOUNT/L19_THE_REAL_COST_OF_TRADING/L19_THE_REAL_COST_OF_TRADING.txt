@@ -1,0 +1,25 @@
+Kabu has started practising on his demo account, and he notices something strange. Every time he opens a trade, it starts slightly negative. Before the price has even moved.
+
+"Is the platform broken?"
+
+It isn't. Kabu is paying to trade. He just can't see the bill.
+
+There are three main costs in Forex.
+
+The first is the spread. You already know that every price has a bid and an ask. You buy at the higher price and sell at the lower price. The gap between them is the spread, and that's why every trade starts slightly negative. You've effectively paid the spread the moment you enter.
+
+The second is commission. Some accounts charge a fixed fee per lot you trade, usually in exchange for a tighter spread. Others have no commission but a wider spread. Neither is automatically better. You need to compare the total cost.
+
+The third is swap, sometimes called the overnight fee. If you hold a trade open past the end of the trading day, you may be charged, or occasionally paid, an amount based on the interest rates of the two currencies. For short trades, it hardly matters. For trades held for weeks, it can add up.
+
+Now, here's the misconception. Beginners think, "These costs are tiny. A spread of one pip doesn't matter."
+
+On one trade, maybe not. But costs are paid on every single trade. A trader who takes ten trades a day is paying the spread ten times a day. Over a month, those tiny costs can become one of the biggest numbers in their account.
+
+It's like a small leak in a water tank. One drip doesn't matter. Drips every second, all month long, empty the tank.
+
+That's also why strategies that chase tiny profits over and over can struggle. The smaller your target, the bigger the slice the costs take out of it.
+
+So Kabu learns to check the spread before he trades, to know whether his account charges commission, and to be aware of swap if he holds a trade overnight.
+
+Now he understands what it costs to get into a trade. Next, he needs to understand how to get into one properly, and how to get out.

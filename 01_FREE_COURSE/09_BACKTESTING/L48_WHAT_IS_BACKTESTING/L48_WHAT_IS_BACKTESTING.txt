@@ -1,0 +1,25 @@
+Kabu tries a new idea on his demo account. It works. He tries it again the next day. It works again.
+
+"I've found it," he tells himself. "This works."
+
+Two trades. That's all the evidence he has.
+
+Here's the problem. Two trades can tell you almost nothing. Flip a coin twice and get heads both times. Does that mean the coin always lands on heads? Of course not. Small samples are mostly luck.
+
+So how do you find out whether a strategy really works, without risking months of real money to find out?
+
+You backtest it.
+
+Backtesting means going back through historical charts and applying your strategy's rules exactly as written, as if you were trading in real time. Every setup that meets the rules gets recorded. Entry, stop, target, result. Then you look at the numbers.
+
+How many trades did it take? How many won? What was the average win compared to the average loss? What was the worst losing streak? How deep did the account fall before it recovered?
+
+A good backtest needs a decent number of trades. Twenty is a start. Fifty or a hundred is far better. The more trades, the more the results reflect the strategy rather than luck.
+
+There's one big trap. Hindsight. When you look at an old chart, you can see what happened next. It's tempting to skip the setups you know failed, or to bend the rules a little because you can see where price went. If you do that, your backtest is fiction.
+
+That's why we use a tool that hides the future. TradingView's bar replay lets you step through a chart one candle at a time, so you make each decision without knowing what comes next.
+
+Think of backtesting as a flight simulator. Pilots don't learn to deal with an engine failure on their first real flight with passengers. They practise it in a simulator, again and again, until it's routine.
+
+So, let's set up the simulator.

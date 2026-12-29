@@ -1,0 +1,39 @@
+Kabu has his setup. Price stretched below the mean. A support level that has held before. A bullish engulfing, confirmed. His entry is planned for the next candle. His target is the SMA fifty.
+
+Everything is ready.
+
+His finger is over the button. And then he stops.
+
+Because there's one thing missing. The thing that cost him two hundred dollars on the very first day.
+
+Where does the stop loss go?
+
+Let's look at the options.
+
+Option one. Just below the low of the bullish engulfing candle. Tight. Small risk. A big potential reward compared to the risk.
+
+Option two. Below the whole support zone. A bit more room. If price breaks through the entire support level, the idea is clearly wrong.
+
+Option three. A fixed distance, based on how much this pair normally moves. Room for normal noise, wherever that puts it.
+
+All three look reasonable. Every one of them has a logic.
+
+But here's what we learned in this course. Where you put your stop decides how big your loss is. And the size of your loss, compared to your win, decides whether a strategy makes money at all. Remember the ninety percent win rate that still lost money.
+
+Put the stop too tight, and normal market movement knocks you out right before price snaps back to the mean. You were right about the trade, and you still lost.
+
+Put it too far, and every loss is so big that your winners can't make up for it.
+
+So where is the stop this strategy is built around? The right answer gives the setup room to work, while keeping the maths of the strategy in your favour. And the difference between choosing the right one and the wrong one can turn the same set of entries into a winning strategy or a losing one.
+
+Pause for a moment. Which one would you choose?
+
+Kabu has come a long way. He understands the market. He understands his account, his leverage, his margin and his costs. He can read candles. He knows the ten patterns that matter, and why patterns fail without context. He can read trends, levels and the mean. He has a checklist, a strategy, and a way to test it.
+
+He has the entry.
+
+Now he needs the rest of the system. The exact stop loss rule, and why it goes there. How to calculate the right position size, so every trade risks exactly what he chooses. How to manage the target. When not to take the trade at all. And the full backtest that shows how the strategy performs.
+
+That's where the free part of this course ends, and the complete system begins.
+
+If you're ready to find out where the stop goes, I'll see you in the next lesson.

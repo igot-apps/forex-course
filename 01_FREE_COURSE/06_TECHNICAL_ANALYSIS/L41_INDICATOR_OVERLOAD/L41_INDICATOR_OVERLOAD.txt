@@ -1,0 +1,31 @@
+Kabu is on a roll. He has candlestick patterns. He has the SMA fifty and the SMA two hundred. And then Sam posts a screenshot of his own chart.
+
+RSI. MACD. Bollinger bands. Stochastic. Three different moving averages. Arrows everywhere.
+
+"More indicators, more confirmation," says Sam.
+
+So Kabu adds them all.
+
+Now his chart looks like a plate of spaghetti. He finds a setup. The RSI says buy. The MACD says sell. The stochastic says wait. Bollinger bands say price is stretched. One moving average is flat, another is rising.
+
+Kabu stares at the screen. "So which one am I supposed to listen to?"
+
+Maybe he needs another indicator to decide between them?
+
+Let's stop.
+
+Here's what most beginners don't realise. Almost all of these indicators are calculated from the same thing: past prices. They're different ways of looking at the same information. So adding more of them doesn't add more information. It adds more opinions about the same information. And when they disagree, which they constantly will, you'll end up choosing the one that agrees with what you already wanted to do.
+
+That's not confirmation. That's confusion with extra steps.
+
+Think about asking ten friends for directions, when all ten of them have only seen the same map. You don't get ten times the information. You get the same map described ten slightly different ways, and an argument.
+
+Professional traders tend to use fewer tools, and to understand each one deeply. Every tool on their chart has a specific job.
+
+So Kabu deletes everything. He goes back to a clean chart, with three tools, and each one answers one question.
+
+The SMA fifty and SMA two hundred tell him the trend and where the mean is. Support and resistance tell him where price has reacted before. And candlestick patterns tell him what buyers and sellers are doing right now.
+
+Trend. Location. Behaviour.
+
+Three questions. Three tools. And now, finally, it's time to put them together.

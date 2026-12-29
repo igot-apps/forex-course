@@ -1,0 +1,37 @@
+Kabu's trade is open. Entry at one point zero eight five zero. Stop at one point zero eight zero two. Target at the SMA fifty, one point zero nine three zero.
+
+And now comes a part nobody warned him about. Watching it.
+
+Price moves up twenty pips. He's tempted to close and grab the profit. Then it dips back ten pips, and he's tempted to close before it turns into a loss. Every candle, his mind offers him a new reason to interfere.
+
+That's what happens to a trader without management rules. The trade gets managed by his nerves.
+
+So Strategy number one has four rules for the time between entry and exit. Decided in advance, so there's nothing left to decide while the trade is running.
+
+Rule one. The target is fixed.
+
+Kabu sets his take profit at the value of the SMA fifty at the moment he enters, and he doesn't move it. Yes, the SMA fifty will keep moving as new candles close. But if Kabu starts chasing a moving line, his target changes on every candle, and the reward he checked before entry, at least one and a half times his risk, stops meaning anything. A fixed target keeps the maths he approved intact. One point zero nine three zero it is.
+
+Rule two. At plus one R, the stop moves to breakeven.
+
+R is simply the size of your risk. Kabu's stop is forty-eight pips away, so one R is forty-eight pips. When price has moved forty-eight pips in his favour, to one point zero eight nine eight, he moves his stop up to his entry price, one point zero eight five zero.
+
+Why? Because at that point, the market has shown that the snap back is underway. If it now reverses all the way, Kabu walks away at roughly breakeven, apart from costs, instead of turning a trade that was well in profit into a full loss. And notice, he doesn't move the stop any earlier than that. Moving it too soon chokes the trade, just like a stop that's too tight.
+
+Rule three. No partial profits.
+
+One entry, one exit. Kabu doesn't close half here and a quarter there. That keeps his results clean, his position sizing simple, and his journal honest. Every trade ends in one of three ways: target, stop, or the time exit.
+
+Which brings us to rule four. The ten-candle rule.
+
+Mean reversion is about a snap back. Rubber bands snap quickly. If ten candles have closed since entry and price has reached neither the target nor the stop, the snap back hasn't happened. The idea has run out of time. Kabu closes the trade at market, whatever it's showing, and moves on.
+
+Without this rule, a trade can drift sideways for days, tying up risk and attention, until it finally falls out of bed and hits the stop. A trade that isn't doing what you expected isn't a trade you're obliged to keep.
+
+Think of it like baking. You set the oven temperature and the timer before the cake goes in. You don't keep opening the door to check, turning the heat up and down. And when the timer goes off, you take it out, whether it looks the way you hoped or not.
+
+So, here's Kabu's trade. Price climbs. It reaches one point zero eight nine eight, plus one R, and he moves his stop to one point zero eight five zero. Price wobbles, pulls back a little, and he does nothing, because there's nothing to decide. Seven candles after entry, price reaches one point zero nine three zero, and his take profit closes the trade.
+
+Eighty pips. One point seven R. And not a single decision made in a panic.
+
+That's what trade management is for. Not cleverness during the trade. Calm, because everything was decided before it.

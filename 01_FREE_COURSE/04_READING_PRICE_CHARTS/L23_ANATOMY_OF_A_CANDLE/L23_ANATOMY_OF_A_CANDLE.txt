@@ -1,0 +1,25 @@
+Let's zoom in on a single candle.
+
+Every candle represents a period of time. On a one-hour chart, each candle is one hour. On a daily chart, each candle is one day. During that period, four prices matter.
+
+The open is the price at the start of the period. The close is the price at the end. The high is the highest price reached. And the low is the lowest price reached.
+
+The thick part of the candle is the body. It's drawn between the open and the close.
+
+If price closed higher than it opened, the candle is bullish. On most charts, that's green. If price closed lower than it opened, the candle is bearish, usually red.
+
+The thin lines above and below the body are the wicks, sometimes called shadows. The upper wick reaches up to the high. The lower wick reaches down to the low.
+
+Now here's where candles become interesting. The wicks tell you where price went, but didn't stay.
+
+Imagine a candle with a long lower wick. That means at some point during that period, sellers pushed price a long way down. But by the end of the period, price had come back up. Sellers pushed hard, but buyers pushed them back.
+
+Think of a tug of war. The body shows where the rope finished. The wicks show how far each team managed to pull it during the fight.
+
+So every candle tells a small story. Who started in control. How far each side pushed. And who was winning when time ran out.
+
+Kabu looks at his chart again and realises it isn't just a row of coloured blocks anymore. Each one is a small battle between buyers and sellers.
+
+But here's a question that catches almost every beginner. If a candle is green, does that mean the buyers are winning, and you should buy?
+
+Let's find out.

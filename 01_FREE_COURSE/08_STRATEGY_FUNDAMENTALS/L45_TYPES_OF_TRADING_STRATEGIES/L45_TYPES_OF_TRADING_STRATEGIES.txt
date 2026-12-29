@@ -1,0 +1,23 @@
+Remember the weather? Sunny days and storms, trends and ranges. Strategies are designed around those conditions. Let's meet the main families.
+
+The first is trend following. The idea is simple: the trend is more likely to continue than to reverse. Trend followers wait for a trending market, wait for a pullback, and then join the trend as it resumes. They're like someone stepping onto a moving walkway, rather than trying to walk against it.
+
+The second is mean reversion. The idea is that when price stretches too far from its average, it tends to snap back. Mean reversion traders wait for price to become overstretched, look for evidence that it's turning, and trade the move back towards the mean. That's the rubber band.
+
+The third is breakout trading. Breakout traders watch a range or a key level and wait for price to break through it with force, expecting a new move to begin. Think of water building up behind a dam until the dam bursts.
+
+The fourth is range trading. Range traders buy near the floor of a range and sell near the ceiling, as long as the range holds.
+
+Now here's the mistake many beginners make. They hear one family is "the best" and use it everywhere. They'll use a trend-following strategy in a sideways market and get chopped to pieces. Or they'll use mean reversion in a powerful trend, and keep buying a market that never stops falling.
+
+No family is best. Each one is right in certain weather and wrong in other weather.
+
+In this course, we're going to learn two strategies.
+
+Strategy number one is a mean reversion strategy. It looks for price stretched far from the SMA fifty, at a meaningful level, with a candlestick pattern showing that the snap back is beginning.
+
+Strategy number two is a bullish trend strategy. It looks for a strong uptrend and joins it when a pullback ends.
+
+Two strategies, for two kinds of weather. And knowing which one to use, and when, is half the skill.
+
+But before we learn either of them, there's a misconception about winning that could ruin both.

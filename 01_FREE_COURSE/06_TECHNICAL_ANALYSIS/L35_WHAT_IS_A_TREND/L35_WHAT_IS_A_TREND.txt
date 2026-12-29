@@ -1,0 +1,25 @@
+Kabu has learned the hard way that a pattern needs context. So where does context start?
+
+With the most basic question you can ask about any chart. Which way is the market going?
+
+Kabu thinks this is easy. "If price is higher today than last week, it's going up."
+
+But look at this chart. Price is higher than it was last week, yes. But in the last three days, it's done nothing but fall. Is that an uptrend?
+
+We need a better definition.
+
+Markets don't move in straight lines. They move in waves. Price pushes up, pulls back, pushes up again, pulls back again. Each push makes a peak, called a high. Each pullback makes a dip, called a low.
+
+In an uptrend, each new high is higher than the last one, and each new low is also higher than the last one. Higher highs and higher lows. Buyers are in control, and every time sellers push back, they fail to push price as low as before.
+
+In a downtrend, it's the opposite. Lower highs and lower lows. Sellers are in control, and every rally by buyers falls short of the last one.
+
+Think of someone walking up a staircase. They step up, pause on the landing, then step up again. Each landing is higher than the last. That's an uptrend. The pauses don't mean they've stopped climbing.
+
+So the question isn't, "Is price higher than last week?" The question is, "Are the highs and lows still stepping up, or have they started stepping down?"
+
+And the moment an uptrend makes a lower low, the staircase is broken. The trend may be changing.
+
+Kabu goes back to that confusing chart, marks each high and each low, and suddenly it's clear. The highs and lows were stepping up for weeks. The last three days are just a pullback onto the landing.
+
+But not every market is climbing or falling. Sometimes it doesn't go anywhere at all.

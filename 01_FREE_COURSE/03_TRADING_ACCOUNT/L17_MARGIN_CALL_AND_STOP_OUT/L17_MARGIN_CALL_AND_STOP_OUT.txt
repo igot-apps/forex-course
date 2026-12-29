@@ -1,0 +1,23 @@
+Kabu's trading app sent him two messages on the day he lost his money. The first one said "margin call". He ignored it. The second one said "stop out". By then it was too late.
+
+So what were those messages trying to tell him?
+
+Remember, when you open a trade, part of your money is locked as margin. Your margin level compares your equity, the live value of your account, against that locked margin.
+
+When your trades are losing, your equity falls. And as equity falls, your margin level falls with it.
+
+At a certain level, set by your broker, you receive a margin call. That's a warning. It's the broker saying, "Your account is getting dangerously close to not being able to support these trades."
+
+If losses continue and your margin level falls even further, you hit the stop out level. At that point the broker doesn't wait for you. It begins automatically closing your trades, usually starting with the biggest loser, to stop your account from going below zero.
+
+Here's an important point. A stop out is not a strategy. It's not a stop loss. It's the emergency exit. If the broker is closing your trades for you, it means you never decided in advance where you'd get out.
+
+Think of it like a fuel warning light. The first light is the margin call. The car stopping on the motorway is the stop out. A professional driver doesn't wait for the car to stop. They plan the journey so the warning light never comes on.
+
+And that's the lesson Kabu takes from this. He didn't lose because of one bad trade. He lost because the trade was too big, he had no exit plan, and the broker had to make that decision for him.
+
+So the next question is obvious. How big should a trade be?
+
+Kabu thinks he knows. "Just use a small lot size, like zero point one."
+
+Let's see if that's true.

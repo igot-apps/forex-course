@@ -1,0 +1,23 @@
+Sam has an answer to this one too. "If you're confident, go big. Risk twenty percent."
+
+Let's see what happens when Kabu tries it.
+
+Every strategy has losing streaks. Even a good strategy, with a positive edge, will sometimes lose five, six, seven trades in a row. It's not a question of if. It's when.
+
+So imagine Kabu risks twenty percent per trade, and hits a losing streak of five. After the first loss, he has eighty percent of his account left. After the second, sixty-four. Then about fifty-one. Then forty-one. Then about thirty-three.
+
+Five losses, and two thirds of his account is gone.
+
+Now imagine he risks one percent per trade. The same five-trade losing streak leaves him with about ninety-five percent of his account. Annoying. Not dangerous.
+
+Here's the part that really matters. Recovering from losses is harder than it looks. If you lose fifty percent of your account, you don't need a fifty percent gain to get back. You need a one hundred percent gain. Lose two thirds, and you need to triple what's left.
+
+The deeper the hole, the harder it is to climb out.
+
+That's why most professional traders risk a small, fixed percentage of their account on each trade, commonly somewhere between half a percent and two percent. The exact number is a personal decision. But the principle is the same. The risk must be small enough that a normal losing streak doesn't damage you.
+
+Think of it like a boxer. A great boxer doesn't win by never getting hit. They win by making sure no single punch can knock them out.
+
+So Kabu sets his rule. A fixed percentage, kept small, on every single trade. Not more when he's confident. Not more to win back a loss. The same, every time.
+
+Because the goal isn't to win the next trade. The goal is to still be trading long enough for the strategy's edge to show up.

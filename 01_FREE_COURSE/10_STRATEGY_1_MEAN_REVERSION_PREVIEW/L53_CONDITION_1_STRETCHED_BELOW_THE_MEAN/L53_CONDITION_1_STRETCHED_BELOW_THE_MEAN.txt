@@ -1,0 +1,23 @@
+Condition one. Price must be stretched well below the SMA fifty.
+
+Kabu's first question is a fair one. "How far is stretched?"
+
+Let's look at a few charts and train the eye.
+
+On this first chart, price is just under the SMA fifty. It dipped below the line, but it's still hugging it. That isn't stretched. That's normal movement around the average. The rubber band is barely pulled.
+
+On this second chart, price has fallen steadily below the line, but the SMA fifty is falling right along with it, keeping pace. The gap isn't really growing. That's a market trending down, with the average following it. Not much tension.
+
+Now look at this third chart. Price has dropped sharply over a handful of candles, faster than the average can follow. The gap between price and the SMA fifty is clearly larger than the normal gaps you can see elsewhere on this chart. That's stretched. The rubber band is pulled tight.
+
+So here's how we judge it. Look to the left of the chart. Compare the current gap between price and the SMA fifty with the typical gaps on the same chart. Stretched means the gap is unusually large for this market, and it got that way quickly.
+
+Notice our candlestick indicator helps with part of this. Because it uses the SMA fifty to decide the trend, it only labels bullish patterns when price is below the SMA fifty. But below is not the same as stretched. The label tells you price is on the right side of the line. Your eyes tell you whether it's far enough.
+
+Think of a swing in a playground. A gentle push barely moves it. Pull it right back, high and tight, and you know exactly which direction it's about to go.
+
+Now, a warning. If the SMA fifty is falling steeply, and the SMA two hundred is above it, the market may be in a powerful downtrend. In conditions like that, the rubber band can keep stretching. We'll talk about when to skip those situations later.
+
+For now, condition one is the starting signal. It tells Kabu, "Pay attention to this chart."
+
+But it doesn't tell him where. For that, we need condition two.

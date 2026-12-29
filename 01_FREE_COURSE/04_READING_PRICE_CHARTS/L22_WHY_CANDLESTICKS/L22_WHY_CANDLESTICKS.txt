@@ -1,0 +1,25 @@
+Kabu has placed his first proper demo trade. He understands his account. He knows his costs. He has a stop loss.
+
+But there's one problem. He picked the direction of that trade by guessing.
+
+He looked at the chart, saw a line going up, and thought, "It's going up, so I'll buy."
+
+To stop guessing, Kabu needs to learn to read the chart. So let's start with what a chart is actually showing you.
+
+A price chart is a record of every price the market has traded at over time. Time runs from left to right. Price runs from bottom to top.
+
+There are three common ways to draw it.
+
+A line chart connects the closing price of each period with a single line. It's clean and simple, but it hides a lot. You can't see how high price went, how low it went, or where it started.
+
+A bar chart shows more. Each bar shows the open, the high, the low and the close for that period. All the information is there, but it can be hard to read quickly.
+
+And then there's the candlestick chart. It shows exactly the same four prices as a bar chart, open, high, low and close, but it draws them in a way your eyes can read instantly. A solid body and thin wicks, coloured to show whether price finished higher or lower.
+
+Here's a simple way to think about it. A line chart is like reading only the final score of a football match. A candlestick is like watching the highlights. Same match, but now you can see who attacked, who defended, and who was in control at the end.
+
+And that's what we really want from a chart. Not just where price went, but the fight that happened along the way, between the buyers pushing price up and the sellers pushing it down.
+
+That's why, from this point in the course, we'll use candlesticks for everything.
+
+But to read a candlestick, you need to know what every part of it means. So let's pull one apart.

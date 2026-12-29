@@ -1,0 +1,27 @@
+Kabu now knows where his stop goes. But that creates a new question. If the stop distance changes from trade to trade, how big should each trade be?
+
+Remember Kabu's old rule? Always zero point one lots. And remember how it failed? Same lot size, completely different risk, because the stop distances were different.
+
+So now we flip it around. We don't start with the lot size. We start with the risk, and work backwards.
+
+Step one. Decide how much money you're willing to lose if this trade is wrong. Let's say Kabu has a one thousand dollar account and he's willing to risk one percent. That's ten dollars.
+
+Step two. Measure the distance from your entry to your stop loss, in pips. Let's say it's twenty-five pips.
+
+Step three. Divide your risk by your stop distance. Ten dollars divided by twenty-five pips is forty cents per pip. That's the value each pip needs to be worth on this trade.
+
+Step four. Convert that into a lot size. On EURUSD, one standard lot is worth about ten dollars per pip, so a micro lot, zero point zero one, is worth about ten cents per pip. Forty cents per pip is four micro lots. Zero point zero four lots.
+
+So Kabu's position size is zero point zero four lots. If price hits his stop, he loses about ten dollars. Exactly what he chose.
+
+Now, the next trade has a stop distance of fifty pips. Same ten dollar risk. Ten divided by fifty is twenty cents per pip. Zero point zero two lots.
+
+Look at that. Different lot sizes, but the same risk on every trade. That's the whole point.
+
+Pip values vary between currency pairs, and with the currency your account is in, so always check the pip value for the pair you're trading. Most platforms and many free position size calculators can do the conversion for you. But you should understand the logic, so you can tell when a number looks wrong.
+
+Think of it like a recipe for a different number of guests. The amount of salt per person stays the same. The total amount changes depending on how many people are coming.
+
+Risk stays the same. Position size adjusts to fit the stop.
+
+So how much should that risk be? One percent? Five? Ten? That's the next lesson.

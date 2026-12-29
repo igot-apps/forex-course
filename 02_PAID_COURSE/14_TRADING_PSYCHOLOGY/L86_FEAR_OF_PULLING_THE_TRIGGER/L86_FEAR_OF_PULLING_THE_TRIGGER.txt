@@ -1,0 +1,23 @@
+Kabu has had a losing week. Then a setup appears. A perfect one. Every condition is met.
+
+And he can't press the button.
+
+His mind fills with reasons. "What if this one loses too? Maybe I should wait for one more candle. Maybe the market's different this week."
+
+By the time he's argued with himself, the entry has passed. And the trade goes on to hit its target without him.
+
+That's fear of pulling the trigger. And it's just as damaging as FOMO, only quieter.
+
+It usually comes after losses. Each loss feels personal, so the brain starts trying to protect you by avoiding the next trade. But a strategy's results depend on taking all of its valid setups, including the ones after a losing streak. Skip the winners that come after the losers, and you're left with only the losses.
+
+Here's what helps.
+
+First, remember that each trade is just one of many. Your edge appears over a large number of trades, not in any single one. This trade doesn't need to win. It just needs to be taken correctly.
+
+Second, make the loss acceptable before you enter. Your risk is small and fixed. You already know the worst case. If that amount feels too frightening to accept, your risk per trade is too high, and you should reduce it.
+
+Third, trust the evidence. Your backtest and your journal show how the strategy performs over many trades. That's information. The fear is just a feeling.
+
+Think of a penalty taker in football. If they think about every penalty they've missed, their legs freeze. The good ones go through the same routine every time, pick their spot, and strike. Whether it goes in or not, they've done their job.
+
+So Kabu's rule is simple. If the checklist says yes, and the risk is within his rules, he takes it. His job is to execute the plan, not to predict the result.

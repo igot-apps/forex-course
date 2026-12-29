@@ -1,0 +1,19 @@
+Kabu's backtest is in. The strategy works. Not on every trade, but over many trades, it has an edge.
+
+But as he reads through his journal, he notices something. The losses aren't spread out evenly. They cluster. Long runs of losing trades, all in the same kind of market.
+
+He goes back to those periods on the chart, and the picture is obvious.
+
+In every one of them, the market wasn't stretching and snapping back. It was trending. Strongly. In a powerful trend, price doesn't return to the mean. It drags the mean along with it. The rubber band never snaps back, because the hand holding it keeps moving.
+
+So mean reversion has a weakness. And it's not a flaw in the rules. It's the weather. This strategy was built for markets that stretch and return, and it struggles in markets that just keep going.
+
+Kabu's first reaction is to fix it. Add a filter, add an indicator, tweak the rules until those losses disappear. But that's the trap. Bend a strategy until it fits every past chart perfectly, and you usually end up with something that fits the past and fails in the future.
+
+There's a better question. Instead of forcing a mean reversion strategy to work in a trending market, what if he had a strategy designed for trending markets?
+
+Think about a toolbox. A hammer is a brilliant tool. But when you need to turn a screw, you don't swing the hammer harder. You pick up a screwdriver.
+
+Kabu has his hammer. Strategy number one, for stretched markets.
+
+Now he needs his screwdriver. A strategy that doesn't fight the trend, but joins it.

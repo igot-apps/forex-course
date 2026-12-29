@@ -1,0 +1,33 @@
+After everything he's learned, Kabu makes a new rule for himself. "From now on, I'll always trade zero point one lots. That's a safe size."
+
+It sounds responsible. Many beginners pick a lot size that feels comfortable and use it on every trade.
+
+But let's put it to the test.
+
+Kabu takes two trades, both with zero point one lots.
+
+On the first trade, he decides he'll get out if price moves twenty pips against him. On the second trade, the chart is more volatile, so he gives it one hundred pips.
+
+Same lot size. Is it the same risk?
+
+No. On EURUSD, zero point one lots is worth roughly one dollar per pip. So on the first trade, if he's wrong, he loses about twenty dollars. On the second trade, he loses about one hundred dollars.
+
+Same lot size. Five times the risk.
+
+So if lot size isn't your risk on its own, what is?
+
+Your risk is made of three things working together. Your position size, the distance to the point where you'll exit if you're wrong, and how much each pip is worth.
+
+Risk equals position size, multiplied by stop distance, multiplied by the value per pip.
+
+Change any one of those, and your risk changes.
+
+Think of it like filling a bucket with water. The lot size is how wide the tap is. The stop distance is how long you leave the tap running. If you only think about how wide the tap is, you'll be surprised how often the bucket overflows.
+
+So professional traders don't start with a lot size. They start with the amount of money they're willing to lose if the trade is wrong. Then they look at where the trade is proven wrong. And only then do they calculate the lot size that fits.
+
+That's a completely different way of thinking from Kabu's "always zero point one" rule. And it's one we'll build step by step when we get to our strategy.
+
+But before Kabu can size a trade properly, there's something else he's been paying without noticing. Every time he opens a trade on his demo account, it starts slightly negative.
+
+Why? Let's find out.

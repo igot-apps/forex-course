@@ -1,0 +1,17 @@
+All three conditions are in place. So, what does Kabu actually do?
+
+The entry is simple. Once the pattern candle has closed, and all three conditions are confirmed, he enters a buy at the open of the next candle.
+
+Why not earlier? Because until the candle closes, the pattern isn't confirmed. And why not wait longer for more proof? Because the longer you wait, the more of the move you give away, and the closer price gets to your target before you're even in.
+
+Now the target. Remember what this strategy is based on. Price stretched too far from its average, snapping back towards it. So the natural target is the mean itself. The SMA fifty.
+
+That's one of the things that makes this strategy logical. The target isn't a random number, or a level picked because it looks nice. It's built into the idea of the strategy. We're betting the rubber band snaps back, so we aim for where the band is anchored.
+
+One detail. The SMA fifty is moving. As price comes back up, the average may continue to drift. So we measure the target based on where the SMA fifty is when we enter, and we'll learn exactly how to manage it as the trade develops in the full system.
+
+So Kabu has his trade plan written down. Market: stretched below the mean. Location: support. Candle: bullish engulfing. Entry: next candle open. Target: the SMA fifty.
+
+Think about how different this is from his very first trade. Back then, he had a button and a hope. Now he has a reason for every decision.
+
+Let's watch the whole thing come together on a real chart.

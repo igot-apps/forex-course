@@ -1,0 +1,21 @@
+Kabu has just learned that price respects levels. But what about a level that follows price as it moves?
+
+That's what a moving average is.
+
+A moving average takes the closing price of the last set number of candles and averages them. A fifty-period simple moving average, or SMA fifty, averages the last fifty closes. When a new candle closes, the oldest one drops off, the newest one is added, and the average moves forward. Draw all those averages as a line, and you get a smooth curve that follows price.
+
+Why is that useful? Because price is noisy. It jumps around. The moving average smooths out the noise and shows you the general direction, and roughly where the "normal" price has been.
+
+In this course, we'll call that line "the mean." The average place price has been recently.
+
+We'll use two moving averages.
+
+The SMA fifty is our main line. If price is above the SMA fifty, the market has been leaning upwards. If price is below it, the market has been leaning downwards. This is the same rule our candlestick indicator uses to decide whether it's in an uptrend or a downtrend.
+
+The SMA two hundred is our slow line, the big picture. When the SMA fifty is above the SMA two hundred, the longer-term trend is up. When it's below, the longer-term trend is down.
+
+Think of a dog on a lead, walking with its owner. The dog runs ahead, falls behind, darts left and right. That's price. The owner walks steadily down the path. That's the moving average. The dog can wander, but it never gets too far from the owner for long.
+
+And that idea, that price tends not to stay too far from its average for too long, is going to become the heart of our first strategy.
+
+But first, let's put these moving averages on our chart.

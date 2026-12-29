@@ -1,0 +1,35 @@
+Sam has a saying. "Stop losses are for people who don't believe in their trades."
+
+Kabu liked that the first time he heard it. It sounded confident.
+
+And then he remembered how his two hundred dollars disappeared.
+
+Let's talk about how you actually get in and out of trades.
+
+The simplest order is a market order. You click buy or sell, and you're filled at the current price. Fast and simple.
+
+A limit order lets you choose a better price than the current one and wait for the market to come to you. For example, buying lower than where price is now, or selling higher.
+
+A stop order is the opposite. It enters only if price moves further in a direction, for example buying only if price breaks above a level.
+
+Then there are the two orders that protect and complete your trade.
+
+The take profit closes your trade automatically when price reaches your target.
+
+And the stop loss closes your trade automatically when price reaches the point where your idea has been proven wrong.
+
+Now let's deal with Sam's idea. Is a stop loss a sign of weakness?
+
+Think about a seatbelt. Wearing one doesn't mean you plan to crash. It means you accept that you can't control every other driver on the road. In the same way, a stop loss doesn't mean you don't believe in your trade. It means you accept that the market can do things you didn't expect, and you've decided in advance how much that is allowed to cost you.
+
+Without a stop loss, who decides when you get out? Either your emotions, or your broker's stop out. You've seen how that ends.
+
+Professional traders don't ask, "Should I use a stop loss?" They ask, "Where should my stop loss go?"
+
+And that turns out to be one of the hardest, most important questions in this entire course. Put it too close, and normal movement knocks you out of a good trade. Put it too far, and one loss can do serious damage.
+
+We're not going to answer it yet. You need to learn to read the market first.
+
+But keep the question in your mind. We will come back to it.
+
+For now, it's time for Kabu to place his first proper trade, on his demo account, with every order in place.

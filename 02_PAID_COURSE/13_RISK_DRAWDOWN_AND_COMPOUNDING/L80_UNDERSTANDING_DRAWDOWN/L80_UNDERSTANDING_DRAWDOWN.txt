@@ -1,0 +1,25 @@
+Three weeks into trading his system on demo, Kabu has a bad run. Six losses in a row. His account is down six percent from its highest point.
+
+He starts to panic. "Is the strategy broken?"
+
+What Kabu is experiencing has a name. Drawdown.
+
+Drawdown is the fall in your account from its highest point to its lowest point before it recovers. If your account peaks at one thousand and fifty dollars and then falls to nine hundred and eighty-seven, that's a drawdown of about six percent.
+
+Every strategy has drawdowns. Every single one. The strategies with the best long-term results in the world still have periods where they lose, sometimes for weeks.
+
+So the real question isn't, "Will I have a drawdown?" It's, "Is this drawdown normal for this strategy?"
+
+And this is where Kabu's backtest becomes priceless. His backtest showed the longest losing streak, and the deepest drawdown, the strategy experienced in the past. If his current drawdown is within that range, it's normal. Painful, but expected. The strategy is doing what it has always done.
+
+If the drawdown goes well beyond anything the backtest showed, that's different. That's a reason to stop, review the journal, and check whether something has changed, in the market or in how he's following the rules.
+
+Think of it like the weather in a city you know well. If you know it usually rains for a week every spring, a week of rain doesn't make you think the climate is broken. But if it rains for three months straight, something unusual is going on.
+
+There's also a mental side. During a drawdown, the urge to change the rules, skip setups, or increase risk to win it back is enormous. Those are exactly the actions that turn a normal drawdown into a disaster.
+
+That's why small risk per trade matters so much. With one percent risk, six losses is a bad week. With twenty percent risk, six losses is the end.
+
+Kabu looks at his backtest. His worst streak in the past was seven trades. Six is normal.
+
+He keeps following the rules.

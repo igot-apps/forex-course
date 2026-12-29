@@ -1,0 +1,25 @@
+Kabu finds a candle with a long lower wick and calls it a hammer. Then he notices there's no body at all. Just a horizontal line at the very top, with a long wick below.
+
+"Is it a hammer? Or a doji?"
+
+It's both, in a way. It's called a dragonfly doji.
+
+A dragonfly doji forms when the open, the close and the high are all at, or extremely close to, the same price. Sellers pushed price down a long way, and buyers brought it all the way back, right to where it opened. It looks like the letter T.
+
+The story is the same as a hammer. Lower prices were rejected. The difference is the body. A hammer has a small body. A dragonfly doji has almost none. Because buyers brought price back all the way to the open, some traders see it as an even stronger rejection.
+
+Its mirror image is the gravestone doji. Open, close and low are all at the bottom, with a long wick reaching up. It looks like an upside-down T. Buyers pushed price up, and sellers brought it all the way back down. It tells the same story as the shooting star: higher prices were rejected.
+
+So here's how to keep these straight without memorising anything.
+
+Long lower wick? Lower prices were rejected. That's the hammer family, and the dragonfly doji is part of it.
+
+Long upper wick? Higher prices were rejected. That's the shooting star family, and the gravestone doji is part of it.
+
+The body only tells you how complete the rejection was.
+
+Think of two goalkeepers. One saves the ball and pushes it back to the edge of the box. The other catches it and throws it all the way back to the halfway line. Both are saves. One is just more complete.
+
+So now Kabu has his rejection patterns. A hammer and a dragonfly doji, rejecting lower prices. A shooting star and a gravestone doji, rejecting higher prices.
+
+But all of these are single candles. What happens when two or three candles together show control actually changing hands?

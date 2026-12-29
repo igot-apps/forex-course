@@ -1,0 +1,21 @@
+Night has a pattern. It gets darker and darker, there's a quiet moment where nothing seems to happen, and then the sun comes up.
+
+The market has a pattern that tells the same story. It's called the morning star.
+
+A morning star is made of three candles.
+
+The first is a large bearish candle. Sellers are firmly in control, and the decline continues.
+
+The second is a small candle. It could be a small red candle, a small green candle, or even a doji. This is the quiet moment. Sellers have pushed again, but this time they made very little progress. The decline is losing energy.
+
+The third is a large bullish candle that closes well into the body of the first candle, ideally past its midpoint. Buyers have arrived, and they've taken back a big part of the sellers' last move.
+
+Read it as one story. Sellers in control. Sellers running out of steam. Buyers taking over.
+
+The evening star is the same story in reverse. A large bullish candle, then a small hesitation candle, then a large bearish candle closing well into the body of the first. Buyers in control, buyers losing energy, sellers taking over. Daylight fading into night.
+
+Now, a practical note about the indicator we'll use in this course. Traditional definitions of the morning and evening star say the middle candle should gap away from the first candle. In the Forex market, gaps are rare, because one candle usually opens right where the last one closed. So our indicator will rarely label these patterns automatically. That doesn't mean they don't happen. It means you'll learn to recognise them with your own eyes, by reading the three-part story, rather than waiting for a label.
+
+And that's really the point of everything we've learned. Kabu doesn't need to memorise ten shapes. He needs to recognise four stories. Indecision. Rejection. A sudden shift in control. A gradual shift in control.
+
+But there's one more distinction to make before we put the patterns on our chart. Some patterns suggest the direction is about to change. Others suggest it's about to continue.
