@@ -1,35 +1,115 @@
-After losing his two hundred dollars, Kabu goes back to the app he used and notices something he ignored the first time.
+# L13 — Choosing a Broker (and the Bonus Trap)
 
-A banner. "Deposit today and get a one hundred percent bonus!"
+After losing his two hundred dollars, Kabu goes back to the trading app he used.
 
-Kabu thinks, "Free money? Why didn't I take that?"
+This time, he notices something he completely ignored before.
 
-Let's stop right there, because this is one of the first traps new traders fall into.
+A banner on the screen says:
 
-A broker is the company that connects you to the market. When you click buy or sell, your order goes through your broker. They hold your money, they show you prices, and they execute your trades.
+"Deposit today and get a 100% bonus!"
 
-That means choosing a broker isn't like choosing a game app. You're choosing who you trust with your money.
+Kabu looks at it and thinks:
 
-So what does a beginner usually look at? The bonus. The flashy adverts. How fast the account can be opened.
+"Free money? Why didn't I take that?"
 
-And what should you actually look at?
+But hold on.
 
-First, regulation. A regulated broker is supervised by a financial authority. That authority sets rules about how client money is kept and how the broker must behave. An unregulated broker answers to nobody. If something goes wrong, you may have nowhere to turn.
+Before Kabu gets excited about the bonus, there's something he needs to understand.
 
-Second, trading costs. Spreads, commissions and overnight fees. We'll cover these properly in a moment, but small costs repeated over hundreds of trades become big costs.
+Who exactly is he giving his money to?
 
-Third, withdrawals. Can you get your money out easily? A broker that makes deposits instant but withdrawals difficult is telling you something.
+You see, when you trade Forex through a broker, that broker provides the platform and services that allow you to place trades in the market.
 
-And fourth, the platform. Does it support the tools we're using in this course, like MT5?
+When you click Buy or Sell, your order is handled according to the broker's execution arrangements.
 
-Now, back to that bonus.
+The broker also provides your trading account, displays prices and processes deposits and withdrawals.
 
-Bonuses usually come with conditions. Often you have to trade a large volume before you can withdraw it, and sometimes before you can withdraw your own deposit. A bonus that encourages you to trade more, and to trade bigger, is not working in your favour as a beginner.
+In other words, you're trusting a company with an important part of your trading experience and, depending on the arrangement, your money.
 
-Here's a simple way to think about it. Choosing a broker is like choosing a bank. You wouldn't pick a bank because it gave you a free t-shirt. You'd pick the one you trust to still have your money tomorrow.
+So choosing a broker isn't like choosing any random app on your phone.
 
-So Kabu ignores the banner. He checks the regulation, compares costs, and reads the withdrawal terms.
+It's a decision you need to take seriously.
 
-But before he puts in a single real dollar, there's something even more important he needs to do.
+Now, what should you look at when choosing one?
 
-He needs to practise without risking anything at all.
+Let's start with something called regulation.
+
+**First: Regulation.**
+
+A regulated broker is supervised by a financial authority.
+
+That authority establishes rules the broker must follow and may monitor how it operates, handles client funds and treats customers.
+
+But here's something important.
+
+Not all regulators offer the same level of protection.
+
+So don't just look for a broker that claims to be regulated.
+
+Find out which financial authority regulates it, check the exact legal company behind the account, and verify that information directly with the regulator.
+
+Also, understand what protections are available if the broker becomes insolvent or something goes wrong.
+
+**Second: Trading costs.**
+
+Every time you trade, there may be costs involved.
+
+These can include spreads, commissions and overnight financing fees, also known as swaps.
+
+A broker advertising zero commission doesn't necessarily mean trading is free.
+
+The spread itself can still cost you money.
+
+We'll examine these costs properly in another lesson.
+
+**Third: Deposits and withdrawals.**
+
+This one is particularly important.
+
+You want to know how easily you can deposit money and, more importantly, withdraw your own money.
+
+Check the available payment methods, withdrawal fees, processing times and any restrictions.
+
+Don't wait until you've made a profit to discover that withdrawing your money is difficult.
+
+**Fourth: The trading platform.**
+
+Does the broker support the platform you intend to use?
+
+For example, in this course, we'll be using MetaTrader 5.
+
+So you'll want a broker that supports MT5 and provides the trading instruments you intend to practise with.
+
+Now, let's return to that bonus Kabu saw earlier.
+
+A 100% deposit bonus sounds attractive.
+
+Imagine depositing $200 and seeing an additional $200 displayed in your account.
+
+It might look like you've suddenly doubled your money.
+
+But here's the catch.
+
+Bonuses often come with conditions.
+
+Some require you to trade a certain volume before you can withdraw the bonus. Others may restrict withdrawals of your own deposit while the bonus remains active.
+
+And some bonuses can disappear when you withdraw money.
+
+The exact conditions depend on the broker and the promotion.
+
+So before accepting any bonus, read the terms carefully.
+
+Remember, you don't need a deposit bonus to become a successful trader.
+
+You need a reliable trading environment, a sound strategy and proper risk management.
+
+So Kabu ignores the flashy advertisement for now.
+
+Instead, he checks the broker's regulation, compares its trading costs and reads the withdrawal conditions.
+
+But there's something else he needs to do before risking another real dollar.
+
+He needs to learn how to practise trading without putting his money at risk.
+
+And that's exactly what we're going to explore next.
