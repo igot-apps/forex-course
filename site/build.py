@@ -149,8 +149,40 @@ code{font-size:.88em}blockquote{border-left:3px solid var(--acc);margin:1em 0;pa
 .nav a{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;background:var(--card)}
 .nav .r{text-align:right}.edit{display:inline-block;margin-top:8px;font:600 14px system-ui,sans-serif;padding:8px 14px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none}
 .src{font:12px ui-monospace,monospace;color:var(--mut);word-break:break-all}
+.player{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:14px system-ui,sans-serif;position:sticky;top:0;z-index:5}
+.player button{font:600 15px system-ui,sans-serif;padding:8px 14px;border-radius:8px;border:0;background:var(--acc);color:#fff}
+.player .st{background:var(--mut)}.player select{font:14px system-ui;max-width:170px}
+.speaking{background:var(--acc2);border-radius:6px;box-shadow:0 0 0 4px var(--acc2)}.edit.alt{background:var(--mut)}
 footer{margin:40px auto 30px;font:13px system-ui,sans-serif;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
 """
+
+
+PLAYER = """<div class="player" hidden><button class="pp" type="button">🔊 Listen</button><button class="st" type="button" hidden>⏹ Stop</button>
+<label>Speed <select class="rate"><option>0.8</option><option selected>1</option><option>1.2</option><option>1.5</option></select></label>
+<label>Voice <select class="voice"></select></label></div>"""
+
+JS = r"""(function(){
+var box=document.querySelector('.player'),area=document.querySelector('.readable');
+if(!box||!area||!('speechSynthesis' in window))return;box.hidden=false;
+var S=speechSynthesis,pp=box.querySelector('.pp'),st=box.querySelector('.st'),rate=box.querySelector('.rate'),vs=box.querySelector('.voice');
+var items=[].slice.call(area.querySelectorAll('p,li,h2,h3,h4')).filter(function(e){return !e.closest('.note')&&e.textContent.trim()});
+var i=0,on=false,paused=false;rate.value=localStorage.rate||'1';
+function voices(){var v=S.getVoices().filter(function(x){return /^en/i.test(x.lang)});vs.innerHTML='';
+v.forEach(function(x){var o=document.createElement('option');o.value=x.name;o.textContent=x.name+' ('+x.lang+')';vs.appendChild(o)});
+if(localStorage.voice)vs.value=localStorage.voice}
+voices();S.onvoiceschanged=voices;
+function mark(){items.forEach(function(e,k){e.classList.toggle('speaking',k===i&&on)})}
+function say(){if(i>=items.length){stop();return}var u=new SpeechSynthesisUtterance(items[i].textContent.trim());
+u.rate=+rate.value;var v=S.getVoices().filter(function(x){return x.name===vs.value})[0];if(v)u.voice=v;
+u.onend=function(){if(on&&!paused){i++;say()}};mark();items[i].scrollIntoView({block:'center',behavior:'smooth'});S.speak(u)}
+function stop(){on=false;paused=false;S.cancel();i=0;mark();pp.textContent='🔊 Listen';st.hidden=true}
+pp.onclick=function(){if(!on){on=true;st.hidden=false;pp.textContent='⏸ Pause';S.cancel();say()}
+else if(!paused){paused=true;S.pause();pp.textContent='▶ Resume'}else{paused=false;S.resume();pp.textContent='⏸ Pause'}};
+st.onclick=stop;rate.onchange=function(){localStorage.rate=rate.value;if(on&&!paused){S.cancel();say()}};
+vs.onchange=function(){localStorage.voice=vs.value;if(on&&!paused){S.cancel();say()}};
+items.forEach(function(e,k){e.addEventListener('dblclick',function(){on=true;paused=false;i=k;st.hidden=false;pp.textContent='⏸ Pause';S.cancel();say()})});
+window.addEventListener('beforeunload',function(){S.cancel()});
+})();"""
 
 
 def page(path, title, body, depth):
@@ -159,7 +191,7 @@ def page(path, title, body, depth):
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>{html.escape(title)} — Forex Course Book</title><link rel="stylesheet" href="{r}style.css"></head><body>
 <header><nav class="top"><a href="{r}">📖 Contents</a><a href="{r}foundation/">Foundation</a><a href="{r}all/">Full course</a><a href="{r}course.md">course.md</a><a href="{GH}">GitHub</a></nav></header>
-<main>{body}</main>
+<main>{body}</main><script src="{r}listen.js" defer></script>
 <footer>Last built {BUILT} · <a href="{GH}">Source on GitHub</a></footer></body></html>"""
     p = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -183,7 +215,8 @@ def lesson_html(l, full=False):
     else:
         content = '<p class="note">✅ Already recorded. The script isn\'t stored as text yet.</p>'
     tag = "h2" if full else "h1"
-    return f'<{tag} id="{l["num"].lower()}">{l["num"]} — {html.escape(l["title"])}</{tag}><span class="badge">{ico} {lab}</span>{content}'
+    player = "" if full or l["kind"] == "P" else PLAYER
+    return f'<{tag} id="{l["num"].lower()}">{l["num"]} — {html.escape(l["title"])}</{tag}><span class="badge">{ico} {lab}</span>{player}<div class="readable">{content}</div>'
 
 
 def build():
@@ -191,6 +224,7 @@ def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     open(os.path.join(OUT, "style.css"), "w", encoding="utf-8").write(CSS)
+    open(os.path.join(OUT, "listen.js"), "w", encoding="utf-8").write(JS)
     open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     flat = [l for p in parts for m in p["mods"] for l in m["lessons"]]
@@ -223,7 +257,11 @@ def build():
         for m in p["mods"]:
             links = "".join(f'<li class="les"><span class="n">{l["num"]}</span><a href="{l["url"].split("/")[2]}/">{BADGE[l["kind"]][0]} {html.escape(l["title"])}</a></li>' for l in m["lessons"])
             mb = f'<p class="crumb"><a href="../../">Contents</a> › {p["name"]}</p><h1>{html.escape(m["title"])}</h1><div class="card"><ul>{links}</ul></div>{md(m["readme"])}'
-            mb += f'<p><a class="edit" href="{edit_link(m["src"])}">✏️ Edit module README</a></p><p class="src">{m["src"]}</p>'
+            mdir = m["src"].rsplit("/", 1)[0]
+            nxt_num = int(m["lessons"][-1]["num"][1:]) + 1 if m["lessons"] else 0
+            newf = f"L{nxt_num:02d}_NEW_LESSON_TITLE/L{nxt_num:02d}_NEW_LESSON_TITLE.txt"
+            mb += f'<p><a class="edit" href="{edit_link(m["src"])}">✏️ Edit module README (titles, story beats, table)</a> <a class="edit alt" href="{GH}/new/{CFG["branch"]}/{mdir}?filename={newf}">➕ Add a lesson here</a></p>'
+            mb += f'<p class="mut">To add a lesson: tap ➕, rename the folder and file (keep the <code>LXX_NAME/LXX_NAME.txt</code> pattern), paste the narration and commit. Then add a row for it in this module\'s README. Renumbering or moving lessons is easier on the PC.</p><p class="src">{m["src"]}</p>'
             page(m["url"] + "index.html", m["title"], mb, 2)
     for i, l in enumerate(flat):
         m = next(mm for p in parts for mm in p["mods"] if mm["dir"] == l["mod"] and mm["part"] == l["part"])
