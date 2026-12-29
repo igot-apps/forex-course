@@ -1,31 +1,91 @@
-Now we've reached one of the most important ideas for a beginner to understand: position size.
+# L08 — Lots & Position Size
 
-You might hear traders talking about lots and wonder, ‘What exactly is a lot?’
+Now, imagine two traders are looking at the same Forex chart.
 
-A lot is simply a standard way of describing the size of a Forex trade.
+They both decide to buy EUR/USD at exactly the same price.
 
-Instead of always saying, ‘I'm trading this many units of currency,’ traders can use the term lot to describe the position size.
+The market moves in their favour by 20 pips.
 
-A standard lot is commonly 100,000 units of the base currency. A mini lot is 10,000 units, and a micro lot is 1,000 units.
+But when they check their accounts, something interesting happens.
 
-But don't let those numbers make this seem more complicated than it is.
+The first trader has made $2, while the second trader has made $20.
 
-The important idea is that the larger your position size, the larger the effect a price movement can have on your account.
+How is that possible?
 
-So two traders could enter the same currency pair, at the same price, and see the same market movement, but experience very different gains or losses because they used different position sizes.
+They entered the same market, at the same price, and experienced exactly the same movement.
 
-And this is why position size matters so much.
+So why are their profits different?
 
-Trading isn't only about deciding whether you think the market will go up or down. You also have to think about how much you're putting at risk if you're wrong.
+The answer is something called **position size**.
 
-That's a lesson we'll return to in much greater detail later in this course.
+You see, when you place a Forex trade, you're not only deciding whether the market will go up or down. You're also deciding how large your trade will be.
 
-For now, I want you to remember the foundation we've built in this first section.
+And in Forex, we commonly describe this trade size using something called a **lot**.
 
-Forex is the global market where currencies are traded against each other. Currency pairs show that relationship. You can go long or short, prices have a bid and an ask, the difference between them is the spread, price movements can be measured in pips, points, and pipettes, and the size of your trade is described using position size and lots.
+Think of a lot as a way of measuring how much currency you're trading.
 
-You now have the basic vocabulary you need to start understanding what traders are actually talking about.
+There are three commonly used lot sizes you'll hear about.
 
-But knowing the vocabulary is only the beginning.
+A standard lot represents 100,000 units of the base currency.
 
-In the next lesson, we're going to look at what actually happens behind those prices — who is participating in the Forex market, why they are trading, and how all of that activity comes together to create the market you see on your screen.
+A mini lot represents 10,000 units.
+
+And a micro lot represents 1,000 units.
+
+Now, don't worry about memorising all these numbers immediately. Let's make them easier to understand.
+
+Imagine you're trading EUR/USD.
+
+If you open a standard lot, you're trading a position equivalent to 100,000 euros.
+
+With a mini lot, that's 10,000 euros.
+
+And with a micro lot, that's 1,000 euros.
+
+Notice something?
+
+The standard lot is ten times larger than the mini lot, and the mini lot is ten times larger than the micro lot.
+
+This means that, for the same currency pair and the same price movement, a larger position will generally produce a larger profit or loss.
+
+Let's return to our two traders.
+
+Suppose Trader A opens a 0.01 lot trade, while Trader B opens a 0.10 lot trade.
+
+On a typical USD-quoted pair like EUR/USD, assuming a USD-denominated account, 0.01 lot is approximately $0.10 per pip, while 0.10 lot is approximately $1 per pip.
+
+Now, if the market moves 20 pips in their favour:
+
+Trader A makes approximately $2.
+
+Trader B makes approximately $20.
+
+Same market movement. Different position sizes. Different profits.
+
+But here's something you need to pay attention to.
+
+The same thing happens when the market moves against them.
+
+Trader A would lose approximately $2, while Trader B would lose approximately $20.
+
+So, increasing your lot size doesn't just increase your potential profit. It also increases your potential loss.
+
+And that's why position size is so important.
+
+Now, there's another important question we haven't answered yet.
+
+How do you know which lot size to use?
+
+Should you always use 0.01 lots because it's small? Or should you increase your lot size whenever you feel confident about a trade?
+
+Neither approach is necessarily correct.
+
+Later in this course, we'll learn how to calculate the appropriate lot size based on how much money we're willing to risk and where our stop loss is placed.
+
+For now, I want you to understand one fundamental idea:
+
+**Your lot size determines how much each price movement affects your trading account.**
+
+And understanding that is an important step towards becoming a more disciplined trader.
+
+In the next lesson, we'll look at the tools you'll need to follow the market and analyse your trades.
