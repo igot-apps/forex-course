@@ -1,21 +1,87 @@
-Now that you understand what a currency pair is, you might look at the Forex market and wonder, ‘Why are some pairs everywhere, while others barely get mentioned?’
+# L04 — Major, Minor & Exotic Currency Pairs
 
-This is where the three main categories come in: major pairs, minor pairs, and exotic pairs.
+Now that you understand what a currency pair is, you might have noticed something interesting when looking through the Forex market.
 
-Major pairs are the most commonly traded currency pairs in the Forex market. They include the major currencies, such as the US dollar, euro, British pound, Japanese yen, Swiss franc, Canadian dollar, Australian dollar, and New Zealand dollar.
+Some currency pairs appear almost everywhere.
 
-For example, EUR slash USD and GBP slash USD are major currency pairs.
+You'll frequently see EUR/USD, GBP/USD and USD/JPY.
 
-Minor pairs also contain major currencies, but they do not include the US dollar. For example, EUR slash GBP compares the euro with the British pound.
+But then you'll come across other pairs that you rarely hear traders talk about.
 
-Then we have exotic pairs. These usually combine a major currency with the currency of a smaller or emerging economy. For example, USD slash GHS compares the US dollar with the Ghanaian cedi.
+Why is that?
 
-Now, don't make the mistake of thinking that ‘exotic’ means bad or useless. It simply describes the category of the pair.
+Are some currencies more important than others?
 
-What matters is that different pairs can have different levels of trading activity, liquidity, and trading costs.
+Well, this brings us to three common categories of currency pairs: major pairs, minor pairs and exotic pairs.
 
-So don't choose a currency pair simply because its name looks interesting. First understand what you're trading.
+Let's start with major pairs.
 
-And now that you know what the different types of currency pairs are, let's answer one of the most important questions in Forex: when you trade a pair, what does it actually mean to buy it or sell it?
+Major pairs are currency pairs that contain the US dollar and one of the other major world currencies.
 
-That's what we're going to look at next.
+These include currencies like the euro, British pound, Japanese yen, Swiss franc, Canadian dollar, Australian dollar and New Zealand dollar.
+
+For example, EUR/USD is a major pair. So is GBP/USD and USD/JPY.
+
+These pairs are among the most actively traded in the Forex market.
+
+Now, why does that matter?
+
+Think about it this way.
+
+When lots of buyers and sellers are actively trading a particular currency pair, it's generally easier for trades to happen without causing large price changes.
+
+This is related to something we'll discuss more later called liquidity.
+
+And generally, major pairs tend to have higher liquidity and tighter spreads than exotic pairs.
+
+But what happens when we compare two major currencies without involving the US dollar?
+
+That's where minor pairs come in.
+
+Minor pairs, also called cross-currency pairs, contain major currencies but exclude the US dollar.
+
+For example, EUR/GBP.
+
+Here, we're comparing the euro directly against the British pound.
+
+Other examples include EUR/JPY and GBP/JPY.
+
+Notice something?
+
+These are still major world currencies. The only difference is that the US dollar isn't part of the pair.
+
+Now, let's look at the third category: exotic pairs.
+
+Exotic pairs typically combine a major currency with the currency of a smaller or emerging economy.
+
+For example, USD/GHS.
+
+This pair compares the US dollar against the Ghanaian cedi.
+
+Other examples include USD/TRY, which compares the US dollar with the Turkish lira.
+
+Now, here's something important.
+
+Don't assume that exotic means bad, useless or impossible to trade.
+
+It simply describes the category.
+
+However, these pairs generally have lower trading activity and can have wider spreads than major pairs.
+
+And that brings us to something I want you to remember.
+
+A popular currency pair isn't automatically a profitable trading opportunity.
+
+And a less popular currency pair isn't automatically a bad one.
+
+What matters is understanding the market you're trading, including its liquidity, trading costs and price behaviour.
+
+So, before choosing a currency pair, don't just ask yourself which one looks interesting.
+
+Understand what you're trading.
+
+Now that you know the different categories of currency pairs, let's answer another important question.
+
+When you open a currency pair and decide to buy or sell it, what are you actually saying?
+
+That's what we're going to explore next.
