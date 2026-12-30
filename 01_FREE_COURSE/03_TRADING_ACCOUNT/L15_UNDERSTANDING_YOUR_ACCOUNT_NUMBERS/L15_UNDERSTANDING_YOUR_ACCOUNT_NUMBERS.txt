@@ -1,29 +1,126 @@
-Kabu now has a demo account. He opens MT5, and at the bottom of the screen he sees a row of numbers. Balance. Equity. Margin. Free margin. Margin level.
 
-When he lost his two hundred dollars, these numbers were on his screen the whole time. He just didn't know what they meant.
 
-So let's fix that, one number at a time.
+# L15 — Balance, Equity, Margin & Free Margin
 
-Balance is the money in your account when you have no open trades. If you deposit one thousand dollars, your balance is one thousand dollars. Your balance only changes when a trade is closed.
+Before we start defining these terms, I want you to imagine that you're the owner of a brokerage company.
 
-Equity is your balance plus or minus whatever your open trades are currently doing. If you have a trade that's up fifty dollars, your equity is one thousand and fifty. If it's down fifty, your equity is nine hundred and fifty. Equity is the real-time value of your account.
+A trader comes to you with $1,000 and wants to open a trading position worth $100,000.
 
-Here's where Kabu went wrong. He was watching his balance and thinking, "I still have my two hundred dollars." But his equity was falling the entire time.
+You agree to let them do this using leverage of 1:100.
 
-Next, margin. When you open a trade, your broker sets aside part of your money as a deposit to keep that trade open. That deposit is the margin. It isn't a fee, and it isn't spent. It's locked while the trade is open and released when you close it.
+But think about it from your position as the broker.
 
-Free margin is what's left over. It's the money still available to open new trades, or to absorb losses on the trades you already have.
+You're allowing someone with only $1,000 to control a position worth $100,000. What happens if the market moves against them?
 
-And margin level is a percentage that compares your equity to your used margin. The lower it gets, the closer you are to trouble.
+They could lose their entire $1,000. And what if the market continues moving against them? Their losses could become greater than the money they have in their account.
 
-Think of it like renting an apartment. Your balance is the money in your bank. The margin is the security deposit you hand over to the landlord. Your free margin is what you have left to live on. If your spending keeps eating into what's left, eventually the landlord starts to worry.
+Now, you could be left with a problem. The trader might not have enough money to cover the loss.
 
-And in trading, when the broker starts to worry, they don't send a polite letter. They start closing your trades.
+You might be thinking, "But can't I just close the trader's position when they start losing too much money?"
 
-That's exactly what happened to Kabu. That message, "stop out", wasn't bad luck. It was the result of these numbers.
+Yes, you can. Brokers have a mechanism called **stop-out**, which allows them to automatically close positions when an account reaches a specified risk level.
 
-But how did a two hundred dollar account burn so fast?
+But here's the problem: the market doesn't always cooperate.
 
-To answer that, we need to talk about the word Sam never explains in his posts.
+Imagine the market suddenly moves very quickly. The broker attempts to close the trader's position, but because of **slippage**, the trade might close at a worse price than expected.
 
-Leverage.
+This means the trader could lose more money than anticipated, potentially leaving the broker exposed to losses.
+
+So, as the broker, you need another way to manage this risk.
+
+One thing you can do is require traders to have a certain amount of money reserved in their accounts before they can open and maintain large positions.
+
+This requirement is called **Margin**.
+
+Margin helps provide financial backing for leveraged positions. It doesn't guarantee that the broker cannot lose money, but it helps manage the risk.
+
+Now that you understand why margin exists, let's see how it works in your trading account.
+
+Imagine you have $1,000 in your account and your broker offers you leverage of 1:100.
+
+You decide to open a trading position worth $20,000.
+
+With leverage of 1:100, the broker requires approximately 1% of the position's value as margin.
+
+So, $20,000 divided by 100 gives us $200.
+
+That $200 is the amount the broker requires you to reserve in your account to support the position.
+
+It's important to understand that this isn't a trading fee, and the broker hasn't taken the money away from you. It's simply reserved while your position is open.
+
+This reserved amount is called **Used Margin**.
+
+You started with $1,000, and $200 is now being used as margin. That leaves you with $800.
+
+This remaining amount is called **Free Margin**.
+
+And yes, you can use your free margin to open additional positions, provided you have enough available and meet the broker's requirements.
+
+For example, if you open another position that requires $200 in margin, your total used margin becomes $400, and your free margin drops to $600.
+
+So, used margin is simply the total amount currently reserved for all your open positions. It doesn't tell you the number of trades you have; it tells you how much money those trades require as margin.
+
+Now, let's understand two other important terms: **Balance and Equity**.
+
+Your **Balance** is the money in your account after completed transactions.
+
+Let's say you have $1,000 and you open a trade.
+
+As the market moves, your trade can start making money or losing money. However, as long as you haven't closed the trade, that profit or loss hasn't yet been added to or deducted from your balance.
+
+For example, suppose your open trade is currently showing a profit of $100.
+
+That is called a **Floating Profit** because the trade is still open. The profit can increase, decrease, or disappear as the market moves.
+
+Your balance remains $1,000, but if you include that $100 profit, your account is now worth $1,100.
+
+This current value of your account is called **Equity**.
+
+So:
+
+- Balance: $1,000
+- Floating profit: $100
+- Equity: $1,100
+- Used margin: $200
+- Free margin: $900
+
+Now imagine the market moves against you instead, and your open trade is showing a loss of $300.
+
+This is called a **Floating Loss** because the trade is still open.
+
+Your balance remains $1,000, but your equity drops to $700.
+
+Since $200 is still being reserved as margin, your free margin becomes $500.
+
+Can you see the relationship?
+
+Your equity changes as your open trades make or lose money. And because free margin is calculated using equity, your free margin also changes.
+
+Now, what happens if your losses continue and your equity becomes too low?
+
+The broker monitors your account. If your equity falls too low compared with the margin being used, the broker may issue a warning called a **Margin Call**.
+
+If things get worse and your account reaches the broker's stop-out level, the broker may automatically close some of your open trades.
+
+Remember, this is why the broker requires margin in the first place: to ensure that leveraged positions have some financial backing and to help manage the risk of losses, including losses caused by sudden market movements and slippage.
+
+The exact margin call and stop-out rules depend on the broker.
+
+Finally, when you close a trade, its profit or loss becomes part of your actual balance, and the margin reserved for that position is released.
+
+Let's quickly recap:
+
+**Balance:** The money in your account after completed transactions.
+
+**Equity:** Your balance plus or minus the current profit or loss on open trades.
+
+**Margin:** The money your broker requires you to reserve to support an open position.
+
+**Used Margin:** The total margin currently reserved for your open positions.
+
+**Free Margin:** The part of your equity that isn't currently being used as margin.
+
+These figures help you understand how much money is in your account, how much is being used to support your trades, and how much remains available.
+
+And that's how they work together.
+
